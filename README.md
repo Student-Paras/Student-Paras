@@ -3,15 +3,15 @@
 
 ### Aspiring Software Developer | Backend Development | AI & Data Science
 
-## 🚀 About Me
+## About Me
 
-- 🎓 B.Tech in Computer Science & Data Science (2023–2027)
-- 💻 Passionate about backend development and problem-solving
-- 🌱 Currently learning Node.js, Express.js and MongoDB
-- 🧠 Practicing Data Structures and Algorithms using Java
-- 🎯 Open to internship and software development opportunities
+- B.Tech in Computer Science & Data Science (2023–2027)
+- Passionate about backend development and problem-solving
+- Currently learning Node.js, Express.js and MongoDB
+- Practicing Data Structures and Algorithms using Java
+- Open to internship and software development opportunities
 
-## 🛠️ Technical Skills
+##Technical Skills
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
